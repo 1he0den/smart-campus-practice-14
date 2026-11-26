@@ -1,0 +1,14 @@
+{
+  "name": "smart-campus-code-based",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-based track of Practice #12: Smart Campus availability checker (plain JavaScript, no runtime dependencies)",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "start": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

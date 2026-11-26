@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Campus Room Availability (code-based)</title>
+<style>
+  :root { --bg:#f8fafc; --fg:#0f172a; --card:#fff; --line:#cbd5e1; --ok:#065f46; --okbg:#d1fae5; --bad:#991b1b; --badbg:#fee2e2; --warn:#92400e; --warnbg:#fef3c7; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f172a; --fg:#e2e8f0; --card:#1e293b; --line:#475569; --ok:#a7f3d0; --okbg:#064e3b; --bad:#fecaca; --badbg:#7f1d1d; --warn:#fde68a; --warnbg:#78350f; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  h1 { grid-column: 1 / -1; font-size: 1.3rem; margin: 0; }
+  label { display:block; margin: 12px 0 4px; font-weight: 600; }
+  input[type=text] { width:100%; padding:8px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; font: inherit; }
+  .switch { display:flex; align-items:center; gap:8px; margin-top:12px; }
+  button { margin-top:16px; width:100%; padding:10px; border:0; border-radius:8px; background:#4f46e5; color:#fff; font: inherit; cursor:pointer; }
+  .result { margin-top:16px; padding:12px; border-radius:8px; font-weight:600; }
+  .result.ok { background:var(--okbg); color:var(--ok); } .result.bad { background:var(--badbg); color:var(--bad); } .result.warn { background:var(--warnbg); color:var(--warn); }
+  table { width:100%; border-collapse: collapse; } th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); }
+  .note { font-size:.85rem; opacity:.8; }
+  @media (max-width: 640px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Smart Campus Room Availability</h1>
+  <section aria-labelledby="form-title">
+    <h2 id="form-title" style="font-size:1rem;margin:0">Check a time slot</h2>
+    <p class="note">Room: Lab B204 · campus clock fixed at 09:00 · max 120 minutes</p>
+    <label for="start">Start time (HH:MM)</label>
+    <input id="start" type="text" value="11:30" placeholder="HH:MM" inputmode="numeric">
+    <label for="duration">Duration (minutes)</label>
+    <input id="duration" type="text" value="60" inputmode="numeric">
+    <div class="switch"><input id="blocked" type="checkbox"><label for="blocked" style="margin:0;font-weight:400">Room is blocked</label></div>
+    <button id="check" type="button">Check availability</button>
+    <div id="result" class="result" role="status" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="bk-title">
+    <h2 id="bk-title" style="font-size:1rem;margin:0">Existing bookings (fictional)</h2>
+    <table><thead><tr><th>Start</th><th>End</th><th>Booked by</th></tr></thead><tbody id="bookings-body"></tbody></table>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

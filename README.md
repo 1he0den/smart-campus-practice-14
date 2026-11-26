@@ -14,7 +14,7 @@ Plain JavaScript (ES modules), no runtime dependencies, fictional data only.
 ## Run
 ```bash
 npm ci
-npm test          # 25 tests: rules + UI for T1-T8, S1-S2, B1-B3
+npm test          # 28 tests: rules + UI for T1-T8, S1-S2, B1-B3
 npm start         # serves http://localhost:8080 (ES modules need http, not file://)
 ```
 

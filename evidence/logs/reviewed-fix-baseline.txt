@@ -1,0 +1,185 @@
+$ npm test
+
+> smart-campus-code-based@1.0.0 test
+> node --test "test/*.test.js"
+
+TAP version 13
+# Subtest: T1 rules: valid free interval
+ok 1 - T1 rules: valid free interval
+  ---
+  duration_ms: 1.5968
+  type: 'test'
+  ...
+# Subtest: T2 rules: overlap with Robotics Team 10:00-11:00
+ok 2 - T2 rules: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 0.237
+  type: 'test'
+  ...
+# Subtest: T3 rules: blocked room
+ok 3 - T3 rules: blocked room
+  ---
+  duration_ms: 0.1073
+  type: 'test'
+  ...
+# Subtest: T4 rules: duration = 0
+ok 4 - T4 rules: duration = 0
+  ---
+  duration_ms: 0.1575
+  type: 'test'
+  ...
+# Subtest: T5 rules: duration = 121
+ok 5 - T5 rules: duration = 121
+  ---
+  duration_ms: 0.2283
+  type: 'test'
+  ...
+# Subtest: T6 rules: past start time
+ok 6 - T6 rules: past start time
+  ---
+  duration_ms: 0.0823
+  type: 'test'
+  ...
+# Subtest: T7 rules: adjacent to 10-11 and 13-14
+ok 7 - T7 rules: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 0.1516
+  type: 'test'
+  ...
+# Subtest: S1 rules: script text as start time
+ok 8 - S1 rules: script text as start time
+  ---
+  duration_ms: 0.0646
+  type: 'test'
+  ...
+# Subtest: S2 rules: non-numeric duration
+ok 9 - S2 rules: non-numeric duration
+  ---
+  duration_ms: 0.3449
+  type: 'test'
+  ...
+# Subtest: B1 rules: boundary: start equals current time
+ok 10 - B1 rules: boundary: start equals current time
+  ---
+  duration_ms: 0.3498
+  type: 'test'
+  ...
+# Subtest: B2 rules: boundary: ends exactly at 24:00
+ok 11 - B2 rules: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 0.178
+  type: 'test'
+  ...
+# Subtest: B3 rules: boundary: ends after 24:00
+ok 12 - B3 rules: boundary: ends after 24:00
+  ---
+  duration_ms: 0.0706
+  type: 'test'
+  ...
+# Subtest: T8 rules: booking data unchanged after all checks
+ok 13 - T8 rules: booking data unchanged after all checks
+  ---
+  duration_ms: 0.2945
+  type: 'test'
+  ...
+# Subtest: T1 UI: valid free interval
+ok 14 - T1 UI: valid free interval
+  ---
+  duration_ms: 140.6928
+  type: 'test'
+  ...
+# Subtest: T2 UI: overlap with Robotics Team 10:00-11:00
+ok 15 - T2 UI: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 15.4776
+  type: 'test'
+  ...
+# Subtest: T3 UI: blocked room
+ok 16 - T3 UI: blocked room
+  ---
+  duration_ms: 13.3571
+  type: 'test'
+  ...
+# Subtest: T4 UI: duration = 0
+ok 17 - T4 UI: duration = 0
+  ---
+  duration_ms: 11.9905
+  type: 'test'
+  ...
+# Subtest: T5 UI: duration = 121
+ok 18 - T5 UI: duration = 121
+  ---
+  duration_ms: 17.1621
+  type: 'test'
+  ...
+# Subtest: T6 UI: past start time
+ok 19 - T6 UI: past start time
+  ---
+  duration_ms: 11.8971
+  type: 'test'
+  ...
+# Subtest: T7 UI: adjacent to 10-11 and 13-14
+ok 20 - T7 UI: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 10.8654
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text as start time
+ok 21 - S1 UI: script text as start time
+  ---
+  duration_ms: 11.0642
+  type: 'test'
+  ...
+# Subtest: S2 UI: non-numeric duration
+ok 22 - S2 UI: non-numeric duration
+  ---
+  duration_ms: 20.8877
+  type: 'test'
+  ...
+# Subtest: B1 UI: boundary: start equals current time
+ok 23 - B1 UI: boundary: start equals current time
+  ---
+  duration_ms: 17.9725
+  type: 'test'
+  ...
+# Subtest: B2 UI: boundary: ends exactly at 24:00
+ok 24 - B2 UI: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 13.1681
+  type: 'test'
+  ...
+# Subtest: B3 UI: boundary: ends after 24:00
+ok 25 - B3 UI: boundary: ends after 24:00
+  ---
+  duration_ms: 8.3351
+  type: 'test'
+  ...
+# Subtest: T8 UI: bookings table unchanged after all checks
+ok 26 - T8 UI: bookings table unchanged after all checks
+  ---
+  duration_ms: 10.927
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text is not injected as markup
+ok 27 - S1 UI: script text is not injected as markup
+  ---
+  duration_ms: 10.3946
+  type: 'test'
+  ...
+# Subtest: Result resets when an input changes (no stale decision)
+ok 28 - Result resets when an input changes (no stale decision)
+  ---
+  duration_ms: 12.4117
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2723.7498
+
+EXIT_CODE=0

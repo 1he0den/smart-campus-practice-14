@@ -22,8 +22,11 @@ export function validateInput({ startText, durationText }, { now, maxMinutes, da
   const start = parseTime(startText);
   if (start === null) return fail('INVALID_START', 'Enter the start time as HH:MM (for example 11:30).');
   const duration = parseDuration(durationText);
-  if (duration === null || duration < 1 || duration > maxMinutes) {
+  if (duration === null || duration < 1) {
     return fail('INVALID_DURATION', `Duration must be a whole number from 1 to ${maxMinutes} minutes.`);
+  }
+  if (duration > maxMinutes) {
+    return fail('INVALID_DURATION', `Booking duration must not exceed ${maxMinutes} minutes.`);
   }
   if (start <= now) {
     return fail('PAST_START', `Start time must be after the current time (${formatTime(now)}).`);

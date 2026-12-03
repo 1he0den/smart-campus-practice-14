@@ -1,0 +1,6 @@
+﻿f72e128 (HEAD -> docs/practice14-submission, origin/main, origin/HEAD) Merge pull request #3 from 1he0den/fix/duration-feedback
+ab47d8c (origin/fix/duration-feedback, fix/duration-feedback) fix: clarify excessive duration feedback and cover regression (#1, #2)
+d6d5994 (main) chore: prepare reproducible practice 14 baseline
+e81d039 (upstream/main, upstream/HEAD) №№
+c3b44dc docs: fix test count
+e98961f code-based track: rules, validation, UI, tests, shared requirements

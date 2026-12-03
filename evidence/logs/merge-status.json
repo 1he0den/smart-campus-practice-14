@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-12-03",
+  "pull_request": "https://github.com/1he0den/smart-campus-practice-14/pull/3",
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-12-03T09:25:04Z",
+  "merged_by": "1he0den",
+  "merge_commit_sha": "f72e128c4772e16e14ccc137ce46c42790878601",
+  "head_sha": "ab47d8ce113be90fe0933ee1b5d131435bf013ab",
+  "base_branch": "main",
+  "reviews": [
+    {
+      "user": "copilot-pull-request-reviewer[bot]",
+      "state": "COMMENTED",
+      "body": "Copilot was unable to review this pull request because the user who requested the review has insufficient remaining quota. Try requesting a review at a lower effort level.",
+      "url": "https://github.com/1he0den/smart-campus-practice-14/pull/3#pullrequestreview-6166888016"
+    }
+  ],
+  "human_approval_recorded": false,
+  "human_comments_recorded": false
+}

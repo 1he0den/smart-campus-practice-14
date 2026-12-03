@@ -1,0 +1,39 @@
+﻿commit ab47d8ce113be90fe0933ee1b5d131435bf013ab
+Author:     1he0den <askarovich0612@gmail.com>
+AuthorDate: Thu Dec 3 14:22:51 2026 +0500
+Commit:     1he0den <askarovich0612@gmail.com>
+CommitDate: Thu Dec 3 14:22:51 2026 +0500
+
+    fix: clarify excessive duration feedback and cover regression (#1, #2)
+
+commit d6d5994970248bbf9241dd5f509132b750922ee0
+Author:     1he0den <askarovich0612@gmail.com>
+AuthorDate: Thu Dec 3 14:20:43 2026 +0500
+Commit:     1he0den <askarovich0612@gmail.com>
+CommitDate: Thu Dec 3 14:20:43 2026 +0500
+
+    chore: prepare reproducible practice 14 baseline
+
+commit e81d0396227659954a235e5ba671ec6fa6eda645
+Author:     Sabyrov Rustem <student@example.com>
+AuthorDate: Thu Nov 26 15:54:20 2026 +0500
+Commit:     Sabyrov Rustem <student@example.com>
+CommitDate: Thu Nov 26 15:54:20 2026 +0500
+
+    №№
+
+commit c3b44dc3a3374054d2afe548e67a823db78badd7
+Author:     Sabyrov Rustem <student@example.com>
+AuthorDate: Thu Nov 26 09:49:08 2026 +0000
+Commit:     Sabyrov Rustem <student@example.com>
+CommitDate: Thu Nov 26 09:49:08 2026 +0000
+
+    docs: fix test count
+
+commit e98961f66e65078b0ab11213643af60c472af5e3
+Author:     Sabyrov Rustem <student@example.com>
+AuthorDate: Thu Nov 26 09:48:57 2026 +0000
+Commit:     Sabyrov Rustem <student@example.com>
+CommitDate: Thu Nov 26 09:48:57 2026 +0000
+
+    code-based track: rules, validation, UI, tests, shared requirements

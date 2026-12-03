@@ -1,0 +1,283 @@
+
+> smart-campus-code-based@1.0.0 test
+> node --test "test/*.test.js"
+
+TAP version 13
+# Subtest: D1 rules: 121 minutes gives explicit upper-limit feedback (\#1, \#2)
+not ok 1 - D1 rules: 121 minutes gives explicit upper-limit feedback (\#1, \#2)
+  ---
+  duration_ms: 2.656
+  type: 'test'
+  location: 'C:\\Users\\backertwain\\Downloads\\software engeneering practice 14\\smart-campus-practice-14\\test\\duration-feedback.test.js:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        available: false,
+        code: 'INVALID_DURATION',
+    +   message: 'Duration must be a whole number from 1 to 120 minutes.',
+    -   message: 'Booking duration must not exceed 120 minutes.',
+        title: 'Invalid input'
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    available: false
+    code: 'INVALID_DURATION'
+    title: 'Invalid input'
+    message: 'Booking duration must not exceed 120 minutes.'
+  actual:
+    available: false
+    code: 'INVALID_DURATION'
+    title: 'Invalid input'
+    message: 'Duration must be a whole number from 1 to 120 minutes.'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/backertwain/Downloads/software%20engeneering%20practice%2014/smart-campus-practice-14/test/duration-feedback.test.js:12:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: D2 UI: 121-minute feedback is visible and resets after correction (\#2)
+not ok 2 - D2 UI: 121-minute feedback is visible and resets after correction (\#2)
+  ---
+  duration_ms: 130.1474
+  type: 'test'
+  location: 'C:\\Users\\backertwain\\Downloads\\software engeneering practice 14\\smart-campus-practice-14\\test\\duration-feedback.test.js:19:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'Invalid input: Duration must be a whole number from 1 to 120 minutes.'
+    - 'Invalid input: Booking duration must not exceed 120 minutes.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Invalid input: Booking duration must not exceed 120 minutes.'
+  actual: 'Invalid input: Duration must be a whole number from 1 to 120 minutes.'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/backertwain/Downloads/software%20engeneering%20practice%2014/smart-campus-practice-14/test/duration-feedback.test.js:29:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: D3 rules: upper-limit feedback follows the configured maximum
+not ok 3 - D3 rules: upper-limit feedback follows the configured maximum
+  ---
+  duration_ms: 0.2939
+  type: 'test'
+  location: 'C:\\Users\\backertwain\\Downloads\\software engeneering practice 14\\smart-campus-practice-14\\test\\duration-feedback.test.js:43:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'Duration must be a whole number from 1 to 60 minutes.'
+    - 'Booking duration must not exceed 60 minutes.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Booking duration must not exceed 60 minutes.'
+  actual: 'Duration must be a whole number from 1 to 60 minutes.'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/backertwain/Downloads/software%20engeneering%20practice%2014/smart-campus-practice-14/test/duration-feedback.test.js:49:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: D4 rules: other invalid durations retain the original feedback
+ok 4 - D4 rules: other invalid durations retain the original feedback
+  ---
+  duration_ms: 0.2376
+  type: 'test'
+  ...
+# Subtest: T1 rules: valid free interval
+ok 5 - T1 rules: valid free interval
+  ---
+  duration_ms: 1.4989
+  type: 'test'
+  ...
+# Subtest: T2 rules: overlap with Robotics Team 10:00-11:00
+ok 6 - T2 rules: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 0.248
+  type: 'test'
+  ...
+# Subtest: T3 rules: blocked room
+ok 7 - T3 rules: blocked room
+  ---
+  duration_ms: 0.1199
+  type: 'test'
+  ...
+# Subtest: T4 rules: duration = 0
+ok 8 - T4 rules: duration = 0
+  ---
+  duration_ms: 0.1467
+  type: 'test'
+  ...
+# Subtest: T5 rules: duration = 121
+ok 9 - T5 rules: duration = 121
+  ---
+  duration_ms: 0.2208
+  type: 'test'
+  ...
+# Subtest: T6 rules: past start time
+ok 10 - T6 rules: past start time
+  ---
+  duration_ms: 0.0855
+  type: 'test'
+  ...
+# Subtest: T7 rules: adjacent to 10-11 and 13-14
+ok 11 - T7 rules: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 0.1512
+  type: 'test'
+  ...
+# Subtest: S1 rules: script text as start time
+ok 12 - S1 rules: script text as start time
+  ---
+  duration_ms: 0.0661
+  type: 'test'
+  ...
+# Subtest: S2 rules: non-numeric duration
+ok 13 - S2 rules: non-numeric duration
+  ---
+  duration_ms: 0.3624
+  type: 'test'
+  ...
+# Subtest: B1 rules: boundary: start equals current time
+ok 14 - B1 rules: boundary: start equals current time
+  ---
+  duration_ms: 0.6394
+  type: 'test'
+  ...
+# Subtest: B2 rules: boundary: ends exactly at 24:00
+ok 15 - B2 rules: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 0.2948
+  type: 'test'
+  ...
+# Subtest: B3 rules: boundary: ends after 24:00
+ok 16 - B3 rules: boundary: ends after 24:00
+  ---
+  duration_ms: 0.15
+  type: 'test'
+  ...
+# Subtest: T8 rules: booking data unchanged after all checks
+ok 17 - T8 rules: booking data unchanged after all checks
+  ---
+  duration_ms: 0.4293
+  type: 'test'
+  ...
+# Subtest: T1 UI: valid free interval
+ok 18 - T1 UI: valid free interval
+  ---
+  duration_ms: 134.0951
+  type: 'test'
+  ...
+# Subtest: T2 UI: overlap with Robotics Team 10:00-11:00
+ok 19 - T2 UI: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 29.6243
+  type: 'test'
+  ...
+# Subtest: T3 UI: blocked room
+ok 20 - T3 UI: blocked room
+  ---
+  duration_ms: 30.4639
+  type: 'test'
+  ...
+# Subtest: T4 UI: duration = 0
+ok 21 - T4 UI: duration = 0
+  ---
+  duration_ms: 26.6798
+  type: 'test'
+  ...
+# Subtest: T5 UI: duration = 121
+ok 22 - T5 UI: duration = 121
+  ---
+  duration_ms: 29.5917
+  type: 'test'
+  ...
+# Subtest: T6 UI: past start time
+ok 23 - T6 UI: past start time
+  ---
+  duration_ms: 13.5151
+  type: 'test'
+  ...
+# Subtest: T7 UI: adjacent to 10-11 and 13-14
+ok 24 - T7 UI: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 17.1795
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text as start time
+ok 25 - S1 UI: script text as start time
+  ---
+  duration_ms: 13.1249
+  type: 'test'
+  ...
+# Subtest: S2 UI: non-numeric duration
+ok 26 - S2 UI: non-numeric duration
+  ---
+  duration_ms: 51.6569
+  type: 'test'
+  ...
+# Subtest: B1 UI: boundary: start equals current time
+ok 27 - B1 UI: boundary: start equals current time
+  ---
+  duration_ms: 50.1172
+  type: 'test'
+  ...
+# Subtest: B2 UI: boundary: ends exactly at 24:00
+ok 28 - B2 UI: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 13.9873
+  type: 'test'
+  ...
+# Subtest: B3 UI: boundary: ends after 24:00
+ok 29 - B3 UI: boundary: ends after 24:00
+  ---
+  duration_ms: 9.5037
+  type: 'test'
+  ...
+# Subtest: T8 UI: bookings table unchanged after all checks
+ok 30 - T8 UI: bookings table unchanged after all checks
+  ---
+  duration_ms: 13.056
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text is not injected as markup
+ok 31 - S1 UI: script text is not injected as markup
+  ---
+  duration_ms: 15.2706
+  type: 'test'
+  ...
+# Subtest: Result resets when an input changes (no stale decision)
+ok 32 - Result resets when an input changes (no stale decision)
+  ---
+  duration_ms: 12.4614
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 29
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2663.5152

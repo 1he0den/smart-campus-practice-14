@@ -1,0 +1,4 @@
+*.pdf binary
+*.docx binary
+# Preserve indentation-only lines emitted by TAP assertion diagnostics.
+evidence/logs/regression-before-fix.txt -whitespace

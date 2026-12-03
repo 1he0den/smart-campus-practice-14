@@ -1,0 +1,19 @@
+{
+  "baseline": "d6d5994970248bbf9241dd5f509132b750922ee0",
+  "comparedRequests": 288,
+  "decisionsUnchanged": true,
+  "dataUnchanged": true,
+  "protectedFilesUnchanged": [
+    "src/data.js",
+    "src/availability.js",
+    "src/ui.js",
+    "src/main.js",
+    "index.html",
+    "package.json",
+    "package-lock.json",
+    "test/cases.js",
+    "test/rules.test.js",
+    "test/ui.test.js"
+  ],
+  "status": "PASS"
+}

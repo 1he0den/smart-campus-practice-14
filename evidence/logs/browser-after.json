@@ -1,0 +1,8 @@
+{
+  "stage": "after",
+  "url": "http://127.0.0.1:8080/",
+  "visible_text": "Invalid input: Booking duration must not exceed 120 minutes.",
+  "code": "INVALID_DURATION",
+  "mobile_no_horizontal_overflow": true,
+  "adjacent_120_minutes": "Available: Lab B204 is free from 11:00 to 13:00. Existing bookings are unchanged."
+}

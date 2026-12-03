@@ -1,0 +1,209 @@
+$ npm test
+
+> smart-campus-code-based@1.0.0 test
+> node --test "test/*.test.js"
+
+TAP version 13
+# Subtest: D1 rules: 121 minutes gives explicit upper-limit feedback (\#1, \#2)
+ok 1 - D1 rules: 121 minutes gives explicit upper-limit feedback (\#1, \#2)
+  ---
+  duration_ms: 1.647
+  type: 'test'
+  ...
+# Subtest: D2 UI: 121-minute feedback is visible and resets after correction (\#2)
+ok 2 - D2 UI: 121-minute feedback is visible and resets after correction (\#2)
+  ---
+  duration_ms: 128.7276
+  type: 'test'
+  ...
+# Subtest: D3 rules: upper-limit feedback follows the configured maximum
+ok 3 - D3 rules: upper-limit feedback follows the configured maximum
+  ---
+  duration_ms: 0.2326
+  type: 'test'
+  ...
+# Subtest: D4 rules: other invalid durations retain the original feedback
+ok 4 - D4 rules: other invalid durations retain the original feedback
+  ---
+  duration_ms: 0.1673
+  type: 'test'
+  ...
+# Subtest: T1 rules: valid free interval
+ok 5 - T1 rules: valid free interval
+  ---
+  duration_ms: 1.4213
+  type: 'test'
+  ...
+# Subtest: T2 rules: overlap with Robotics Team 10:00-11:00
+ok 6 - T2 rules: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 0.1973
+  type: 'test'
+  ...
+# Subtest: T3 rules: blocked room
+ok 7 - T3 rules: blocked room
+  ---
+  duration_ms: 0.0886
+  type: 'test'
+  ...
+# Subtest: T4 rules: duration = 0
+ok 8 - T4 rules: duration = 0
+  ---
+  duration_ms: 0.1091
+  type: 'test'
+  ...
+# Subtest: T5 rules: duration = 121
+ok 9 - T5 rules: duration = 121
+  ---
+  duration_ms: 0.1971
+  type: 'test'
+  ...
+# Subtest: T6 rules: past start time
+ok 10 - T6 rules: past start time
+  ---
+  duration_ms: 0.0769
+  type: 'test'
+  ...
+# Subtest: T7 rules: adjacent to 10-11 and 13-14
+ok 11 - T7 rules: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 0.1478
+  type: 'test'
+  ...
+# Subtest: S1 rules: script text as start time
+ok 12 - S1 rules: script text as start time
+  ---
+  duration_ms: 0.0676
+  type: 'test'
+  ...
+# Subtest: S2 rules: non-numeric duration
+ok 13 - S2 rules: non-numeric duration
+  ---
+  duration_ms: 0.3705
+  type: 'test'
+  ...
+# Subtest: B1 rules: boundary: start equals current time
+ok 14 - B1 rules: boundary: start equals current time
+  ---
+  duration_ms: 0.4051
+  type: 'test'
+  ...
+# Subtest: B2 rules: boundary: ends exactly at 24:00
+ok 15 - B2 rules: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 0.2475
+  type: 'test'
+  ...
+# Subtest: B3 rules: boundary: ends after 24:00
+ok 16 - B3 rules: boundary: ends after 24:00
+  ---
+  duration_ms: 0.083
+  type: 'test'
+  ...
+# Subtest: T8 rules: booking data unchanged after all checks
+ok 17 - T8 rules: booking data unchanged after all checks
+  ---
+  duration_ms: 0.3056
+  type: 'test'
+  ...
+# Subtest: T1 UI: valid free interval
+ok 18 - T1 UI: valid free interval
+  ---
+  duration_ms: 126.9478
+  type: 'test'
+  ...
+# Subtest: T2 UI: overlap with Robotics Team 10:00-11:00
+ok 19 - T2 UI: overlap with Robotics Team 10:00-11:00
+  ---
+  duration_ms: 17.2099
+  type: 'test'
+  ...
+# Subtest: T3 UI: blocked room
+ok 20 - T3 UI: blocked room
+  ---
+  duration_ms: 13.1881
+  type: 'test'
+  ...
+# Subtest: T4 UI: duration = 0
+ok 21 - T4 UI: duration = 0
+  ---
+  duration_ms: 11.2602
+  type: 'test'
+  ...
+# Subtest: T5 UI: duration = 121
+ok 22 - T5 UI: duration = 121
+  ---
+  duration_ms: 14.5862
+  type: 'test'
+  ...
+# Subtest: T6 UI: past start time
+ok 23 - T6 UI: past start time
+  ---
+  duration_ms: 10.2968
+  type: 'test'
+  ...
+# Subtest: T7 UI: adjacent to 10-11 and 13-14
+ok 24 - T7 UI: adjacent to 10-11 and 13-14
+  ---
+  duration_ms: 11.5056
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text as start time
+ok 25 - S1 UI: script text as start time
+  ---
+  duration_ms: 10.7174
+  type: 'test'
+  ...
+# Subtest: S2 UI: non-numeric duration
+ok 26 - S2 UI: non-numeric duration
+  ---
+  duration_ms: 16.5034
+  type: 'test'
+  ...
+# Subtest: B1 UI: boundary: start equals current time
+ok 27 - B1 UI: boundary: start equals current time
+  ---
+  duration_ms: 18.0454
+  type: 'test'
+  ...
+# Subtest: B2 UI: boundary: ends exactly at 24:00
+ok 28 - B2 UI: boundary: ends exactly at 24:00
+  ---
+  duration_ms: 13.4263
+  type: 'test'
+  ...
+# Subtest: B3 UI: boundary: ends after 24:00
+ok 29 - B3 UI: boundary: ends after 24:00
+  ---
+  duration_ms: 11.5768
+  type: 'test'
+  ...
+# Subtest: T8 UI: bookings table unchanged after all checks
+ok 30 - T8 UI: bookings table unchanged after all checks
+  ---
+  duration_ms: 10.8194
+  type: 'test'
+  ...
+# Subtest: S1 UI: script text is not injected as markup
+ok 31 - S1 UI: script text is not injected as markup
+  ---
+  duration_ms: 10.0606
+  type: 'test'
+  ...
+# Subtest: Result resets when an input changes (no stale decision)
+ok 32 - Result resets when an input changes (no stale decision)
+  ---
+  duration_ms: 17.7564
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2680.0031
+
+EXIT_CODE=0

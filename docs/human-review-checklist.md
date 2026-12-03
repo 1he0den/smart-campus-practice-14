@@ -4,7 +4,7 @@ Implementation: [PR #3](https://github.com/1he0den/smart-campus-practice-14/pull
 
 The source was already merged when evidence preparation resumed. A subsequent review can assess the code and remaining documentation, but cannot retroactively satisfy the requirement for approval before that merge. Record this exception honestly and ask the instructor how to address it if necessary.
 
-Assigned reviewers: Rauan Tuken (`delulumf`) for validation/tests and Nurzhan Kozhabergenov (`KozhabergenovNurzhan`) for booking preservation/evidence. Review date: [actual date]. Final reviewed commit: [actual hash]. Decision and reasoning: [actual human response]. These are assigned tasks; completed review is not yet recorded.
+Assigned reviewers: Rauan Tuken (`rauantuken06`) for validation/tests and Nurzhan Kozhabergenov (`KozhabergenovNurzhan`) for booking preservation/evidence. Review date: [actual date]. Final reviewed commit: [actual hash]. Decision and reasoning: [actual human response]. These are assigned tasks; completed review is not yet recorded.
 
 - [ ] Correctness: 121 is rejected with the explicit upper-limit message; 0 and malformed inputs retain their original message.
 - [ ] Correctness: 120 minutes is allowed when otherwise valid; future-time, blocked-room, overlap and midnight rules are preserved.

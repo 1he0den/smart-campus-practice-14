@@ -7,18 +7,18 @@ Dear Mr. Azimkhanov,
 Please find our Smart Campus Room Availability Checker Practice #14 submission below.
 
 - Class day and time: Thursday, 2 PM (Asia/Qyzylorda).
-- Named team members: Rauan Tuken, 24B032069 (delulumf); Nurzhan Kozhabergenov, 24B050485 (KozhabergenovNurzhan). [Add the submitting student's name and ID if a separate participant; confirm the roster.]
+- Named team members: Rauan Tuken, 24B032069 (rauantuken06); Nurzhan Kozhabergenov, 24B050485 (KozhabergenovNurzhan). [Add the submitting student's name and ID if a separate participant; confirm the roster.]
 - Assigned responsibilities: Rauan — validation and regression-test review; Nurzhan — booking-preservation and submission-evidence review. [Replace pending tasks with the actual completed contributions and links after review.]
 - Recorded action: GitHub account 1he0den merged implementation PR #3. [Confirm the owner's full name/ID.]
 - Repository: https://github.com/1he0den/smart-campus-practice-14
 - Implementation PR: https://github.com/1he0den/smart-campus-practice-14/pull/3
-- Documentation PR: [insert actual PR URL from docs/evidence-matrix.md].
+- Documentation PR: https://github.com/1he0den/smart-campus-practice-14/pull/4.
 - Issues: https://github.com/1he0den/smart-campus-practice-14/issues/1 and https://github.com/1he0den/smart-campus-practice-14/issues/2
 - Baseline: d6d5994970248bbf9241dd5f509132b750922ee0.
 - Implementation: ab47d8ce113be90fe0933ee1b5d131435bf013ab.
 - Implementation merge: f72e128c4772e16e14ccc137ce46c42790878601.
 - Final delivery: practice14-submission tag; exact hash in delivery-references.txt accompanying the checkout and in the documentation PR description.
-- Report: https://github.com/1he0den/smart-campus-practice-14/blob/docs/practice14-submission/docs/practice-report.md (PDF beside the Markdown report).
+- Report: https://github.com/1he0den/smart-campus-practice-14/blob/docs/practice14-submission/docs/practice-report.md (PDF and DOCX beside the Markdown report).
 - Evidence: https://github.com/1he0den/smart-campus-practice-14/tree/docs/practice14-submission/evidence
 - Project export: the complete source checkout/repository; no ZIP or WinRAR archive.
 - Local demo: http://127.0.0.1:8080 after running the README instructions. This is a local address, not an externally accessible live demo.

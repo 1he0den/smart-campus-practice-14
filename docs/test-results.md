@@ -13,7 +13,7 @@ Execution date: 3 December 2026 (Asia/Qyzylorda). Node 22.23.2, npm 11.7.0, Pyth
 | Preserve baseline behavior | `node docs/scripts/verify-preservation.mjs` | 288 requests compared; decisions and frozen data unchanged | 0 | [preservation.txt](../evidence/logs/preservation.txt) |
 | Runtime dependency audit | `npm audit --omit=dev` | 0 vulnerabilities | 0 | [runtime-audit.txt](../evidence/logs/runtime-audit.txt) |
 
-The expected failures demonstrate that the new assertions detect the original generic message. They are retained as evidence, not described as a passing run. The original 28 tests were not edited or removed. There are no build, lint, or typecheck commands in this project's package.json; React/Vite checks from an unrelated parent-directory instruction file do not apply to this plain JavaScript application.
+The expected failures demonstrate that the new assertions detect the original generic message. They are retained as evidence, not described as a passing run. Logs use UTF-8 and normalized line endings without changing their output text. TAP assertion diagnostics include indentation-only lines; .gitattributes preserves those lines by excluding that raw failing-output file from whitespace checking. PDF/DOCX reports are marked binary. The original 28 tests were not edited or removed. There are no build, lint, or typecheck commands in this project's package.json; React/Vite checks from an unrelated parent-directory instruction file do not apply to this plain JavaScript application.
 
 ## Expected and observed scenarios
 

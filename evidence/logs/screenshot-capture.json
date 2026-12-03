@@ -1,0 +1,100 @@
+[
+  {
+    "file": "github-repository.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14",
+    "http_status": 200,
+    "title": "GitHub - 1he0den/smart-campus-practice-14: Smart Campus Practice 14: focused duration feedback, regression tests, and collaboration evidence \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "github-baseline-commit.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/commit/d6d5994970248bbf9241dd5f509132b750922ee0",
+    "http_status": 200,
+    "title": "chore: prepare reproducible practice 14 baseline \u00b7 1he0den/smart-campus-practice-14@d6d5994 \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "github-issue-1.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/issues/1",
+    "http_status": 200,
+    "title": "Improve validation feedback for duration greater than 120 minutes \u00b7 Issue #1 \u00b7 1he0den/smart-campus-practice-14",
+    "status": "captured"
+  },
+  {
+    "file": "github-issue-2.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/issues/2",
+    "http_status": 200,
+    "title": "Add regression test for 121-minute booking requests \u00b7 Issue #2 \u00b7 1he0den/smart-campus-practice-14",
+    "status": "captured"
+  },
+  {
+    "file": "github-issue-list.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/issues?q=is%3Aissue",
+    "http_status": 200,
+    "title": "Issues \u00b7 1he0den/smart-campus-practice-14 \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "github-feature-branch.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/tree/fix/duration-feedback",
+    "http_status": 200,
+    "title": "GitHub - 1he0den/smart-campus-practice-14 at fix/duration-feedback \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "github-pull-request.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/pull/3",
+    "http_status": 200,
+    "title": "Clarify booking duration limit and add regression coverage by 1he0den \u00b7 Pull Request #3 \u00b7 1he0den/smart-campus-practice-14",
+    "status": "captured"
+  },
+  {
+    "file": "github-code-diff.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/pull/3/files",
+    "http_status": 200,
+    "title": "Clarify booking duration limit and add regression coverage by 1he0den \u00b7 Pull Request #3 \u00b7 1he0den/smart-campus-practice-14 \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "github-merge-status.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/pull/3",
+    "http_status": 200,
+    "title": "Clarify booking duration limit and add regression coverage by 1he0den \u00b7 Pull Request #3 \u00b7 1he0den/smart-campus-practice-14",
+    "status": "captured"
+  },
+  {
+    "file": "github-documentation-pr.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/pull/4",
+    "http_status": 200,
+    "title": "Add Practice 14 report, evidence, and independent review checklist by 1he0den \u00b7 Pull Request #4 \u00b7 1he0den/smart-campus-practice-14",
+    "status": "captured"
+  },
+  {
+    "file": "github-final-history.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/commits/docs/practice14-submission/",
+    "http_status": 200,
+    "title": "Commits \u00b7 1he0den/smart-campus-practice-14 \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "ai-review-log.png",
+    "url": "https://github.com/1he0den/smart-campus-practice-14/blob/docs/practice14-submission/docs/ai-review-log.md",
+    "http_status": 200,
+    "title": "smart-campus-practice-14/docs/ai-review-log.md at docs/practice14-submission \u00b7 1he0den/smart-campus-practice-14 \u00b7 GitHub",
+    "status": "captured"
+  },
+  {
+    "file": "baseline-test-log.png",
+    "url": "http://127.0.0.1:8080/evidence/logs/baseline-tests.txt",
+    "http_status": 200,
+    "title": "",
+    "status": "captured"
+  },
+  {
+    "file": "final-test-log.png",
+    "url": "http://127.0.0.1:8080/evidence/logs/submission-tests.txt",
+    "http_status": 200,
+    "title": "",
+    "status": "captured"
+  }
+]

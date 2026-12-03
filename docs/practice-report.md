@@ -1,8 +1,11 @@
 # AI-Driven Software Engineering — Practice #14
 
-Submitting student / repository owner: [Full name], [Student ID]  
-Class: Thursday, 2 PM (Asia/Qyzylorda)  
-Named team members: Rauan Tuken (24B032069, delulumf); Nurzhan Kozhabergenov (24B050485, KozhabergenovNurzhan)  
+Submitting student / repository owner: [Full name], [Student ID]
+
+Class: Thursday, 2 PM (Asia/Qyzylorda)
+
+Named team members: Rauan Tuken (24B032069, rauantuken06); Nurzhan Kozhabergenov (24B050485, KozhabergenovNurzhan)
+
 Date: 3 December 2026
 
 ## 1. Introduction
@@ -41,7 +44,7 @@ Baseline: 28 passed, 0 failed. New assertions before the fix: 29 passed and 3 fa
 
 ## 9. Pull request
 
-[PR #3](https://github.com/1he0den/smart-campus-practice-14/pull/3) proposed `fix/duration-feedback` into main, linked both issues, and described the problem, changed files, tests, risks, and review checklist. It was merged externally while report preparation was paused. Remaining report and evidence work is submitted on `docs/practice14-submission` through a separate documentation PR; this does not change application behavior.
+[PR #3](https://github.com/1he0den/smart-campus-practice-14/pull/3) proposed `fix/duration-feedback` into main, linked both issues, and described the problem, changed files, tests, risks, and review checklist. It was merged externally while report preparation was paused. Remaining report and evidence work is submitted on `docs/practice14-submission` through [PR #4](https://github.com/1he0den/smart-campus-practice-14/pull/4); this does not change application behavior. GitHub accepted review requests to rauantuken06 and KozhabergenovNurzhan after both became repository collaborators.
 
 ## 10. Human code review
 
@@ -67,7 +70,7 @@ The final delivery snapshot is identified by the `practice14-submission` tag and
 
 ## 15. Screenshots
 
-Genuine screenshots are stored in [evidence/screenshots](../evidence/screenshots/). They cover the running application, desktop/mobile validation before and after, real repository and issue pages, baseline commit, feature branch, raw test logs, PR description, actual diff, AI review log, Git history, and actual merged status. Browser views of raw logs are labelled as such, not described as terminal screenshots. No human approval screenshot exists because no human approval has been recorded. The screenshot inventory and capture outcomes are in the evidence matrix and browser capture log.
+Genuine screenshots are stored in [evidence/screenshots](../evidence/screenshots/). They cover the running application, desktop/mobile validation before and after, real repository and issue pages, baseline commit, feature branch, raw test logs, PR description, actual diff, AI review log, Git history, and actual merged status. Browser views of raw logs are labelled as such, not described as terminal screenshots. No human approval screenshot exists because no human approval has been recorded. The screenshot inventory and capture outcomes are in the evidence matrix and browser capture log. The report is exported as PDF using ReportLab and as DOCX using standard Office Open XML; source and exporters are retained.
 
 ## 16. Reflection
 

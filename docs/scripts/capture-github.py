@@ -15,6 +15,7 @@ targets = [
     ('github-pull-request.png', base + '/pull/3', False),
     ('github-code-diff.png', base + '/pull/3/files', False),
     ('github-merge-status.png', base + '/pull/3', False),
+    ('github-documentation-pr.png', base + '/pull/4', False),
     ('github-final-history.png', base + '/commits/docs/practice14-submission/', False),
     ('ai-review-log.png', base + '/blob/docs/practice14-submission/docs/ai-review-log.md', False),
     ('baseline-test-log.png', 'http://127.0.0.1:8080/evidence/logs/baseline-tests.txt', True),
